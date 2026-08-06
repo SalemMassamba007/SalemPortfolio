@@ -1,0 +1,41 @@
+@if (contactScreenService.contactInfo) {
+  <div>
+    <app-contact-me></app-contact-me>
+  
+  </div>
+}
+@if (!contactScreenService.contactInfo) {
+
+  <div class="hero">
+    <div class="heading">
+      <div class="cover"></div>
+      <h1>Salem Massamba</h1>
+      <h2>Software Developer</h2>
+      <h3>Giving you code that runs</h3>
+    </div>
+    <div class="hero-image" (click)="show()">
+      <img src="assets/upgradedImage-removebg.png" alt="Rich Massamba" srcset="" />
+    </div>
+  </div>
+  <main>
+    <nav>
+      <ul>
+        <a href="#aboutMe"><li>About Me</li></a>
+        <a href="#clientTestimonials"><li>Client Testimonies</li></a>
+        <a href="#myStats"><li>My Stats</li></a>
+        <a href="#myProjects"><li>My Projects</li></a>
+      </ul>
+    </nav>
+    <hr class="underNav"  id="aboutMe">
+    <div class="alt-contact-button" (click)="show()"><img src="assets/upgradedImage-removebg.png" alt="Rich Massamba" srcset="" /></div>
+    <section class="content">
+      <app-about-me></app-about-me>
+      <hr id="clientTestimonials"/>
+      <app-client-testimonials></app-client-testimonials>
+      <hr  id="myStats"/>
+      <app-my-stats></app-my-stats>
+      <hr  id="myProjects"/>
+      <app-my-projects></app-my-projects>
+    </section>
+  </main>
+}
